@@ -1,2 +1,2 @@
 y="hello Coder"
-print()
+print(y)
